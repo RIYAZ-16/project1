@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8ff">
+  <meta name="description" content="Zetlan Technologies DevOps delivery platform demonstration.">
+  <title>Zetlan | DevOps Delivery Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap%22 rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+ 
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#overview" aria-label="Zetlan DevOps home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy">
+          <strong>ZETLAN</strong>
+          <small>ENGINEERING DELIVERY</small>
+        </span>
+      </a>
+ 
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview">Overview</a>
+        <a class="nav-link" href="#pipeline">Pipeline</a>
+        <a class="nav-link" href="#platform">Platform</a>
+      </nav>
+ 
+      <div class="topbar-actions">
+        <span class="environment"><span class="environment-dot"></span> TRAINING ENVIRONMENT</span>
+        <button class="icon-button" id="themeButton" type="button" aria-label="Toggle display theme" title="Toggle display theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Z"/></svg>
+        </button>
+      </div>
+    </header>
+ 
+    <main id="main-content">
+      <section class="hero section-wrap" id="overview">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> DELIVERY OPERATIONS / 01</div>
+          <h1>Ship with confidence.<br><span>Operate with clarity.</span></h1>
+          <p class="hero-description">
+            A practical delivery environment demonstrating how modern teams move code from commit to production.
+            This application is delivered using GitHub, Jenkins, Docker and Kubernetes.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#pipeline">
+              Explore delivery pipeline
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"/></svg>
+            </a>
+            <button class="button button-secondary" id="healthButton" type="button">
+              <span class="button-pulse"></span> Run system check
+            </button>
+          </div>
+          <p class="check-result" id="result" role="status" aria-live="polite">System check has not been run yet.</p>
+        </div>
+ 
+        <div class="hero-visual" aria-label="Illustration of a software delivery pipeline">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="visual-center">
+            <div class="center-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 15.5 24 9l12 6.5v17L24 39l-12-6.5v-17Z"/><path d="m12.5 16 11.5 6.5L35.5 16M24 23v15"/></svg>
+            </div>
+            <strong>DELIVERY</strong>
+            <span>ENGINE</span>
+          </div>
+          <div class="orbit-node node-git"><span class="node-symbol">G</span><small>GIT</small></div>
+          <div class="orbit-node node-build"><span class="node-symbol">▣</span><small>BUILD</small></div>
+          <div class="orbit-node node-container"><span class="node-symbol">◇</span><small>IMAGE</small></div>
+          <div class="orbit-node node-cluster"><span class="node-symbol">K</span><small>CLUSTER</small></div>
+          <div class="visual-caption"><span class="caption-line"></span> CONTINUOUS DELIVERY WORKFLOW</div>
+        </div>
+      </section>
+ 
+      <section class="metrics section-wrap" aria-label="Platform capabilities">
+        <article class="metric-card">
+          <div class="metric-icon icon-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8m-4-4v4"/></svg></div>
+          <div><span class="metric-label">SOURCE CONTROL</span><strong>GitHub</strong><small>Versioned application code</small></div>
+          <span class="metric-index">01</span>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon icon-violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h16M17 10l3 2-3 2"/></svg></div>
+          <div><span class="metric-label">AUTOMATION</span><strong>Jenkins</strong><small>Build and delivery pipeline</small></div>
+          <span class="metric-index">02</span>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon icon-cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="m4.5 7.8 7.5 4.3 7.5-4.3M12 12v8.5"/></svg></div>
+          <div><span class="metric-label">PACKAGING</span><strong>Docker</strong><small>Portable container images</small></div>
+          <span class="metric-index">03</span>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon icon-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/><path d="M8 9.5h8M8 13h8M8 16.5h5"/></svg></div>
+          <div><span class="metric-label">ORCHESTRATION</span><strong>Kubernetes</strong><small>Resilient application rollout</small></div>
+          <span class="metric-index">04</span>
+        </article>
+      </section>
+ 
+      <section class="content-grid section-wrap" id="pipeline">
+        <article class="panel pipeline-panel">
+          <div class="panel-heading">
+            <div>
+              <div class="eyebrow">AUTOMATION FLOW / 02</div>
+              <h2>From commit to cluster</h2>
+            </div>
+            <span class="live-label"><span></span> WORKFLOW MODEL</span>
+          </div>
+          <p class="panel-intro">Each stage has a clear responsibility and a verifiable outcome.</p>
+ 
+          <div class="pipeline-list">
+            <div class="pipeline-step">
+              <div class="step-marker marker-blue">01</div>
+              <div class="step-content"><strong>Code commit</strong><span>Developer pushes a change to the main branch.</span></div>
+              <span class="step-tag">GITHUB</span>
+            </div>
+            <div class="pipeline-connector"></div>
+            <div class="pipeline-step">
+              <div class="step-marker marker-violet">02</div>
+              <div class="step-content"><strong>Continuous integration</strong><span>Webhook starts Jenkins; source is checked out and tested.</span></div>
+              <span class="step-tag">JENKINS</span>
+            </div>
+            <div class="pipeline-connector"></div>
+            <div class="pipeline-step">
+              <div class="step-marker marker-cyan">03</div>
+              <div class="step-content"><strong>Image packaging</strong><span>Docker builds a versioned image and publishes it.</span></div>
+              <span class="step-tag">DOCKER HUB</span>
+            </div>
+            <div class="pipeline-connector"></div>
+            <div class="pipeline-step">
+              <div class="step-marker marker-green">04</div>
+              <div class="step-content"><strong>Continuous deployment</strong><span>Kubernetes rolls out the new application version.</span></div>
+              <span class="step-tag">K3S / K8S</span>
+            </div>
+          </div>
+        </article>
+ 
+        <aside class="panel platform-panel" id="platform">
+          <div class="eyebrow">PLATFORM TOPOLOGY / 03</div>
+          <h2>Two-server architecture</h2>
+          <p class="panel-intro">Separate build automation from the application runtime.</p>
+ 
+          <div class="server-card server-jenkins">
+            <div class="server-topline"><span class="server-indicator"></span> SERVER 01 <span class="server-role">CI SERVER</span></div>
+            <strong>Jenkins EC2</strong>
+            <div class="server-tools"><span>Jenkins</span><span>Docker</span><span>Git</span><span>kubectl</span></div>
+          </div>
+          <div class="connection">
+            <span class="connection-line"></span>
+            <span class="connection-label">PRIVATE VPC NETWORK</span>
+            <span class="connection-line"></span>
+          </div>
+          <div class="server-card server-kubernetes">
+            <div class="server-topline"><span class="server-indicator"></span> SERVER 02 <span class="server-role">RUNTIME SERVER</span></div>
+            <strong>Kubernetes EC2</strong>
+            <div class="server-tools"><span>K3s</span><span>Pods</span><span>Services</span><span>Monitoring</span></div>
+          </div>
+          <div class="architecture-note">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 17 5v4.7c0 4.1-2.8 6.6-7 7.8-4.2-1.2-7-3.7-7-7.8V5l7-2.5Z"/><path d="m7 10 2 2 4-4"/></svg>
+            <span>Kubernetes API access is restricted to the Jenkins server's security group.</span>
+          </div>
+        </aside>
+      </section>
+ 
+      <section class="bottom-banner section-wrap">
+        <div class="banner-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3.5 7.5v9L12 21l8.5-4.5v-9L12 3Z"/><path d="m8 12 2.5 2.5L16.5 8.5"/></svg></div>
+        <div>
+          <strong>Built for repeatable delivery.</strong>
+          <p>Commit small changes, validate every build and deploy with confidence.</p>
+        </div>
+        <a href="#overview" class="back-to-top">Back to top <span>↑</span></a>
+      </section>
+    </main>
+ 
+    <footer class="footer section-wrap">
+      <span>© <span id="year"></span> Zetlan Technologies</span>
+      <span>DEVOPS TRAINING PROJECT <i></i> CI/CD DEMONSTRATION</span>
+      <span class="footer-version">UI RELEASE 2.0</span>
+    </footer>
+  </div>
+ 
+  <script>
+    const healthButton = document.getElementById("healthButton");
+    const result = document.getElementById("result");
+ 
+    healthButton.addEventListener("click", () => {
+      const checkedAt = new Date().toLocaleTimeString();
+      result.textContent = `Success: the application is responding. Check completed at ${checkedAt}.`;
+      healthButton.classList.add("checked");
+      healthButton.innerHTML = '<span class="button-pulse"></span> System check complete';
+    });
+ 
+    document.getElementById("year").textContent = new Date().getFullYear();
+ 
+    document.getElementById("themeButton").addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      const isDark = document.body.classList.contains("dark-mode");
+      document.getElementById("themeButton").setAttribute(
+        "aria-label",
+        isDark ? "Switch to light theme" : "Switch to dark theme"
+      );
+    });
+  </script>
+</body>
+</html>+

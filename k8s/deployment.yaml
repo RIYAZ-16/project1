@@ -1,0 +1,96 @@
+apiVersion: apps/v1
+
+kind: Deployment
+
+metadata:
+
+  name: webapp
+
+  namespace: devops-demo
+
+  labels:
+
+    app: webapp
+
+spec:
+
+  replicas: 2
+
+  selector:
+
+    matchLabels:
+
+      app: webapp
+
+  strategy:
+
+    type: RollingUpdate
+
+    rollingUpdate:
+
+      maxSurge: 1
+
+      maxUnavailable: 0
+
+  template:
+
+    metadata:
+
+      labels:
+
+        app: webapp
+
+    spec:
+
+      containers:
+
+        - name: webapp
+
+          image: grrajesh/single-server-devops-cicd:latest
+
+          imagePullPolicy: Always
+
+          ports:
+
+            - name: http
+
+              containerPort: 80
+
+          readinessProbe:
+
+            httpGet:
+
+              path: /healthz
+
+              port: http
+
+            initialDelaySeconds: 3
+
+            periodSeconds: 5
+
+          livenessProbe:
+
+            httpGet:
+
+              path: /healthz
+
+              port: http
+
+            initialDelaySeconds: 10
+
+            periodSeconds: 10
+
+          resources:
+
+            requests:
+
+              cpu: 100m
+
+              memory: 64Mi
+
+            limits:
+
+              cpu: 500m
+
+              memory: 256Mi
+ 
